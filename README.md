@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # InterestExtensions
 
 [![NuGet Version](https://img.shields.io/nuget/v/InterestExtensions.svg?color=blue&label=NuGet%20Version)](https://www.nuget.org/packages/InterestExtensions)
